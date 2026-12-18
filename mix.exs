@@ -44,7 +44,7 @@ defmodule Membrane.RTSP.Plugin.Mixfile do
       {:membrane_rtp_aac_plugin, "~> 0.9.1"},
       {:membrane_rtp_opus_plugin, "~> 0.10.0"},
       {:membrane_tcp_plugin, "~> 0.6.0"},
-      {:membrane_h26x_plugin, "~> 0.10.0"},
+      {:membrane_h26x_plugin, ">= 0.10.0 and < 0.13.0"},
       {:membrane_udp_plugin, "~> 0.14.0"},
       {:membrane_aac_plugin, "~> 0.19.0"},
       {:ex_sdp, "~> 1.1"},
