@@ -75,7 +75,7 @@ defmodule Membrane.RTSP.TCP.Decapsulator do
          complete_packets
        ) do
     case rest do
-      <<complete_packet_binary::binary-size(payload_length), rest::binary>> ->
+      <<complete_packet_binary::binary-size(^payload_length), rest::binary>> ->
         complete_packets = [complete_packet_binary | complete_packets]
 
         get_complete_packets(rest, rtsp_session, complete_packets)
@@ -100,7 +100,7 @@ defmodule Membrane.RTSP.TCP.Decapsulator do
         rest_length = actual_length - expected_length
         rtsp_message_length = byte_size(rtsp_message_start) - rest_length
 
-        <<rtsp_message::binary-size(rtsp_message_length)-unit(8), rest::binary>> =
+        <<rtsp_message::binary-size(^rtsp_message_length)-unit(8), rest::binary>> =
           rtsp_message_start
 
         RTSP.handle_response(rtsp_session, rtsp_message)

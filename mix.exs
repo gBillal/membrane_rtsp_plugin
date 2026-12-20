@@ -1,7 +1,7 @@
 defmodule Membrane.RTSP.Plugin.Mixfile do
   use Mix.Project
 
-  @version "0.7.2"
+  @version "0.7.3"
   @github_url "https://github.com/gBillal/membrane_rtsp_plugin"
 
   def project do
